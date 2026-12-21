@@ -4,7 +4,7 @@
 
 I'm a Computer Science undergraduate specialising in Blockchain Technology. I build full-stack applications with a focus on backend systems, real-time communication and applied cryptography.
 
-[LinkedIn](https://www.linkedin.com/in/adhithya-s-n-46489228a/) · [Email](mailto:snadhithya2005@gmail.com)
+[Portfolio](https://adhithya.triplewave64.chatgpt.site/) · [LinkedIn](https://www.linkedin.com/in/adhithya-s-n-46489228a/) · [Email](mailto:snadhithya2005@gmail.com)
 
 ## Projects
 
